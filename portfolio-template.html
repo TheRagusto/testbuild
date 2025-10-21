@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Rafael Trejo - Portfolio</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    
+    <!-- Meta Tags -->
+    <meta name="description" content="Rafael Trejo - Music Producer & Visual Artist from Caracas, Venezuela">
+    <meta name="keywords" content="music, producer, visual artist, caracas, venezuela, portfolio">
+    <meta name="author" content="Rafael Trejo">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Rafael Trejo - Portfolio">
+    <meta property="og:description" content="Music Producer & Visual Artist from Caracas, Venezuela">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-domain.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="about">
+        <div class="hero-content">
+            <h1 class="hero-title">Rafael Trejo</h1>
+            <p class="hero-subtitle">
+                Soy de Caracas, Venezuela. Resido en CDMX<br>
+                Enfocado en la producción musical y audiovisual.<br>
+                Apasionado por el storytelling<br>
+                en cualquiera de sus presentaciones.<br>
+                <a href="https://www.canva.com/design/DAFY0JK_NIA/9eOEjmNh_LCIkUo1f5KeRQ/view" 
+                   target="_blank" class="cv-link">Para acceder a mi CV haz click aquí</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section class="section" id="music">
+        <div class="container">
+            <h2 class="section-title">Música</h2>
+            <div class="music-grid">
+                <div class="music-item">
+                    <div class="soundcloud-embed">
+                        <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1814084637&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+                        </iframe>
+                    </div>
+                    <div class="music-info">
+                        <p>Melodía, Letra y Voz Steph Perez<br>
+                        Guitarra Rodrigo Guerrero<br>
+                        Producción y Captura Rafael Trejo<br>
+                        Mezcla Pablo Tovar</p>
+                    </div>
+                </div>
+                
+                <div class="music-item">
+                    <div class="soundcloud-embed">
+                        <iframe width="100%" height="300" frameborder="no" allow="autoplay"
+                            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/1779260775&visual=true&wmode=transparent">
+                        </iframe>
+                    </div>
+                    <div class="music-info">
+                        <p>Producción, Composición y Captura Rafael Trejo</p>
+                    </div>
+                </div>
+                
+                <div class="music-item">
+                    <div class="soundcloud-embed">
+                        <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay"
+                            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/2069711716&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
+                        </iframe>
+                    </div>
+                    <div class="music-info">
+                        <p>Producción, Composición (Letra y Música), Voz y Synths Rafael Trejo<br>
+                        Guitarra Nilo Poga<br>
+                        Batería Rodrigo Valdez<br>
+                        Grabado en NFT estudios Mérida, Yucatán</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section class="section" id="videos">
+        <div class="container">
+            <h2 class="section-title">Videos</h2>
+            <div class="video-carousel">
+                <div class="video-slide active">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/eTviGXcaWHo?rel=0" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <p>Proyecto Universitario final de la Asignatura Producción Cinematográfica. Participé como Director de Fotografía y Editor.</p>
+                    </div>
+                </div>
+                
+                <div class="video-slide">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/7hNqBENfL2U?rel=0" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <p>Cortometraje en el que participé como guionista y editor.</p>
+                    </div>
+                </div>
+                
+                <div class="video-slide">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/1tLDN47xFkk?rel=0" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <p>Sesión acústica grabada por Jose Ulín, composición y ejecución de mi autoría.</p>
+                    </div>
+                </div>
+                
+                <!-- Carousel Controls -->
+                <button class="carousel-arrow prev" onclick="prevSlide()">‹</button>
+                <button class="carousel-arrow next" onclick="nextSlide()">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section class="section" id="design">
+        <div class="container">
+            <h2 class="section-title">Diseño</h2>
+            <div class="design-grid">
+                <div class="design-item" onclick="openModal('assets/images/caracas-by-night.png')">
+                    <div class="design-thumbnail">
+                        <img src="assets/images/caracas-by-night.png" alt="Caracas by Night Poster">
+                    </div>
+                    <div class="design-info">
+                        <p>Diseño de poster inspirado en el Raptor House y la iconografía del Metro de Caracas</p>
+                    </div>
+                </div>
+                
+                <div class="design-item" onclick="openModal('assets/images/recipe.jpg')">
+                    <div class="design-thumbnail">
+                        <img src="assets/images/recipe.jpg" alt="Medical Recipe Design">
+                    </div>
+                    <div class="design-info">
+                        <p>Diseño de recetario médico</p>
+                    </div>
+                </div>
+                
+                <div class="design-item" onclick="openModal('assets/images/ceiba.jpg')">
+                    <div class="design-thumbnail">
+                        <img src="assets/images/ceiba.jpg" alt="Ceiba Beer Design">
+                    </div>
+                    <div class="design-info">
+                        <p>Proyecto Universitario. Diseño de AD para la cervecería yucateca Ceiba</p>
+                    </div>
+                </div>
+                
+                <div class="design-item" onclick="openModal('assets/images/rag.png')">
+                    <div class="design-thumbnail">
+                        <img src="assets/images/rag.png" alt="Music Event Template">
+                    </div>
+                    <div class="design-info">
+                        <p>Diseño de template para evento de música</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Design Images -->
+    <div class="modal" id="designModal">
+        <div class="modal-background" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <img id="modalImage" src="" alt="Design Image">
+            <button class="modal-close" onclick="closeModal()">×</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <img src="assets/images/logo.png" alt="Rafael Trejo Logo">
+            </div>
+            <div class="navbar-menu">
+                <a href="#about" class="navbar-link">Sobre Mí</a>
+                <a href="#music" class="navbar-link">Música</a>
+                <a href="#videos" class="navbar-link">Videos</a>
+                <a href="#design" class="navbar-link">Diseño</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
